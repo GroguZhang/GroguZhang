@@ -1,8 +1,8 @@
 <div align="center">
 
-# GroguZhang · D.Z CARD LAB
+# DoctorZhang (GroguZhang) · D.Z CARD LAB
 
-**球星卡全栈产品主理人 · AI 工作流与音乐教育跨界创作者**
+**音乐学博士 · AI 全栈创作者 · 球星卡藏家**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-groguzhang.github.io-0A84FF?style=for-the-badge&logo=safari&logoColor=white)](https://groguzhang.github.io)
 [![D.Z Card Lab](https://img.shields.io/badge/送评代卖-dzcardlab.art-D4AF37?style=for-the-badge&logo=vercel&logoColor=black)](https://dzcardlab.art)
